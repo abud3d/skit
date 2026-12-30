@@ -76,28 +76,12 @@
       "parentId": "lineage-hamad"
     },
     {
-      "id": "hamad-unknown-3",
-      "name": "ابن غير مسمى (3)",
-      "gender": "male",
-      "birth": "",
-      "note": "ورد ضمن العدد الإجمالي لأبناء حمد، ولم يرد اسمه في البيانات.",
-      "parentId": "lineage-hamad"
-    },
-    {
       "id": "p-root",
       "name": "سليمان",
       "gender": "male",
       "birth": "",
       "note": "رحمه الله · ابن حمد بن سليمان · عدد الأبناء المذكور: 12",
       "parentId": "lineage-hamad"
-    },
-    {
-      "id": "s2",
-      "name": "سليمان",
-      "gender": "male",
-      "birth": "",
-      "note": "رحمه الله · عدد الأبناء المذكور: 12",
-      "parentId": "p-root"
     },
     {
       "id": "jw",
