@@ -1,0 +1,558 @@
+{
+  "version": 1,
+  "family": "السكيت",
+  "people": [
+    {
+      "id": "p-root",
+      "name": "سليمان حمد سليمان السكيت",
+      "gender": "male",
+      "birth": "",
+      "note": "الاسم الرئيسي للشجرة كما حدده المستخدم.",
+      "parentId": null
+    },
+    {
+      "id": "s1",
+      "name": "سليمان",
+      "gender": "male",
+      "birth": "",
+      "note": "رحمه الله · عدد الأبناء المذكور: 3",
+      "parentId": "p-root"
+    },
+    {
+      "id": "m1",
+      "name": "محمد",
+      "gender": "male",
+      "birth": "",
+      "note": "رحمه الله · عدد الأبناء المذكور: 1",
+      "parentId": "p-root"
+    },
+    {
+      "id": "h1",
+      "name": "حمد",
+      "gender": "male",
+      "birth": "",
+      "note": "رحمه الله · عدد الأبناء المذكور: 6",
+      "parentId": "p-root"
+    },
+    {
+      "id": "f1",
+      "name": "فاطمة",
+      "gender": "female",
+      "birth": "",
+      "note": "رحمها الله",
+      "parentId": "p-root"
+    },
+    {
+      "id": "s2",
+      "name": "سليمان",
+      "gender": "male",
+      "birth": "",
+      "note": "رحمه الله · عدد الأبناء المذكور: 12",
+      "parentId": "p-root"
+    },
+    {
+      "id": "sk",
+      "name": "سكيت",
+      "gender": "male",
+      "birth": "",
+      "note": "رحمه الله · عدد الأبناء المذكور: 9",
+      "parentId": "p-root"
+    },
+    {
+      "id": "az",
+      "name": "عبدالعزيز",
+      "gender": "male",
+      "birth": "",
+      "note": "رحمه الله · عدد الأبناء المذكور: 7",
+      "parentId": "p-root"
+    },
+    {
+      "id": "n1",
+      "name": "نورة",
+      "gender": "female",
+      "birth": "",
+      "note": "رحمها الله",
+      "parentId": "p-root"
+    },
+    {
+      "id": "hs",
+      "name": "حصة",
+      "gender": "female",
+      "birth": "",
+      "note": "رحمها الله",
+      "parentId": "p-root"
+    },
+    {
+      "id": "md1",
+      "name": "موضي",
+      "gender": "female",
+      "birth": "",
+      "note": "رحمها الله",
+      "parentId": "p-root"
+    },
+    {
+      "id": "jw",
+      "name": "جوزاء",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "ar",
+      "name": "عبدالرحمن",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 15",
+      "parentId": "p-root"
+    },
+    {
+      "id": "mn",
+      "name": "منصور",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "at",
+      "name": "عطاء",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 10",
+      "parentId": "p-root"
+    },
+    {
+      "id": "sl",
+      "name": "سالم",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 11",
+      "parentId": "p-root"
+    },
+    {
+      "id": "lt",
+      "name": "لطيفة",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "md2",
+      "name": "موضي",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "al1",
+      "name": "عليا",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "om",
+      "name": "عمر",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 5",
+      "parentId": "p-root"
+    },
+    {
+      "id": "so",
+      "name": "سعاد",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "is",
+      "name": "إسماعيل",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 5",
+      "parentId": "p-root"
+    },
+    {
+      "id": "ly",
+      "name": "ليلى",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "hd",
+      "name": "هدى",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "aw",
+      "name": "عبدالوهاب",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 18",
+      "parentId": "p-root"
+    },
+    {
+      "id": "sh",
+      "name": "سهيلة",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "nh",
+      "name": "نهى",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "sr",
+      "name": "شروق",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "tr",
+      "name": "تركي",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 4",
+      "parentId": "p-root"
+    },
+    {
+      "id": "mr",
+      "name": "منار",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "s3",
+      "name": "سليمان",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 4",
+      "parentId": "p-root"
+    },
+    {
+      "id": "h2",
+      "name": "حمد",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 4",
+      "parentId": "p-root"
+    },
+    {
+      "id": "n2",
+      "name": "نوف",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "sj",
+      "name": "شجون",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "m2",
+      "name": "محمد",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 3",
+      "parentId": "p-root"
+    },
+    {
+      "id": "mo",
+      "name": "موسى",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "bd",
+      "name": "بدر",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "bo",
+      "name": "بدور",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "p-root"
+    },
+    {
+      "id": "at1",
+      "name": "عبدالله",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 1",
+      "parentId": "at"
+    },
+    {
+      "id": "at2",
+      "name": "حمد",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 2",
+      "parentId": "at"
+    },
+    {
+      "id": "at3",
+      "name": "منال",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "at"
+    },
+    {
+      "id": "at4",
+      "name": "نوره",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "at"
+    },
+    {
+      "id": "at5",
+      "name": "فاطمة",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "at"
+    },
+    {
+      "id": "at6",
+      "name": "محمد",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "at"
+    },
+    {
+      "id": "at7",
+      "name": "منيرة",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "at"
+    },
+    {
+      "id": "at8",
+      "name": "عبدالإله",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "at"
+    },
+    {
+      "id": "at9",
+      "name": "أحمد",
+      "gender": "male",
+      "birth": "",
+      "note": "عدد الأبناء المذكور: 1",
+      "parentId": "at"
+    },
+    {
+      "id": "at10",
+      "name": "عبدالكريم",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "at"
+    },
+    {
+      "id": "sl1",
+      "name": "تغريد",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "sl"
+    },
+    {
+      "id": "sl2",
+      "name": "ندى",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "sl"
+    },
+    {
+      "id": "sl3",
+      "name": "هيا",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "sl"
+    },
+    {
+      "id": "sl4",
+      "name": "ساره",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "sl"
+    },
+    {
+      "id": "sl5",
+      "name": "أحمد",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "sl"
+    },
+    {
+      "id": "sl6",
+      "name": "سعد",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "sl"
+    },
+    {
+      "id": "sl7",
+      "name": "نوره",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "sl"
+    },
+    {
+      "id": "sl8",
+      "name": "سليمان",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "sl"
+    },
+    {
+      "id": "sl9",
+      "name": "عبدالعزيز",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "sl"
+    },
+    {
+      "id": "sl10",
+      "name": "ريما",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "sl"
+    },
+    {
+      "id": "sl11",
+      "name": "لينا",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "sl"
+    },
+    {
+      "id": "om1",
+      "name": "وعد",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "om"
+    },
+    {
+      "id": "om2",
+      "name": "نوره",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "om"
+    },
+    {
+      "id": "om3",
+      "name": "عذراء",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "om"
+    },
+    {
+      "id": "om4",
+      "name": "نوف",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "om"
+    },
+    {
+      "id": "om5",
+      "name": "عبدالله",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "om"
+    },
+    {
+      "id": "is1",
+      "name": "سليمان",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "is"
+    },
+    {
+      "id": "is2",
+      "name": "سعد",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "is"
+    },
+    {
+      "id": "is3",
+      "name": "سلطان",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "is"
+    },
+    {
+      "id": "is4",
+      "name": "هيا",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "is"
+    },
+    {
+      "id": "is5",
+      "name": "عليا",
+      "gender": "female",
+      "birth": "",
+      "note": "",
+      "parentId": "is"
+    }
+  ]
+}
