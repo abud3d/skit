@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "family": "السكيت",
+  "people": [
+    {
+      "id": "ancestor-1",
+      "name": "اسم الجد المؤسس",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": null
+    },
+    {
+      "id": "child-1",
+      "name": "اسم الابن",
+      "gender": "male",
+      "birth": "",
+      "note": "",
+      "parentId": "ancestor-1"
+    }
+  ]
+}
