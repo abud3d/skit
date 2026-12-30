@@ -1,30 +1,39 @@
 {
-  "version": 1,
+  "version": 2,
+  "revision": 2,
   "family": "السكيت",
   "people": [
     {
-      "id": "p-root",
-      "name": "سليمان حمد سليمان السكيت",
+      "id": "lineage-muhammad",
+      "name": "محمد بن إبراهيم بن صالح بن المنجم بن عرين",
       "gender": "male",
       "birth": "",
-      "note": "الاسم الرئيسي للشجرة كما حدده المستخدم.",
+      "note": "أصل النسب المذكور في تسلسل العائلة.",
       "parentId": null
     },
     {
-      "id": "s1",
+      "id": "lineage-skit",
+      "name": "سكيت",
+      "gender": "male",
+      "birth": "",
+      "note": "رحمه الله · عدد الأبناء المذكور: 1",
+      "parentId": "lineage-muhammad"
+    },
+    {
+      "id": "lineage-sulaiman",
       "name": "سليمان",
       "gender": "male",
       "birth": "",
       "note": "رحمه الله · عدد الأبناء المذكور: 3",
-      "parentId": "p-root"
+      "parentId": "lineage-skit"
     },
     {
-      "id": "m1",
-      "name": "محمد",
+      "id": "lineage-hamad",
+      "name": "حمد",
       "gender": "male",
       "birth": "",
-      "note": "رحمه الله · عدد الأبناء المذكور: 1",
-      "parentId": "p-root"
+      "note": "رحمه الله · عدد الأبناء المذكور: 6",
+      "parentId": "lineage-sulaiman"
     },
     {
       "id": "h1",
@@ -32,7 +41,15 @@
       "gender": "male",
       "birth": "",
       "note": "رحمه الله · عدد الأبناء المذكور: 6",
-      "parentId": "p-root"
+      "parentId": "lineage-hamad"
+    },
+    {
+      "id": "m1",
+      "name": "محمد",
+      "gender": "male",
+      "birth": "",
+      "note": "رحمه الله · عدد الأبناء المذكور: 1",
+      "parentId": "lineage-hamad"
     },
     {
       "id": "f1",
@@ -40,7 +57,39 @@
       "gender": "female",
       "birth": "",
       "note": "رحمها الله",
-      "parentId": "p-root"
+      "parentId": "lineage-hamad"
+    },
+    {
+      "id": "hamad-unknown-1",
+      "name": "ابن غير مسمى (1)",
+      "gender": "male",
+      "birth": "",
+      "note": "ورد ضمن العدد الإجمالي لأبناء حمد، ولم يرد اسمه في البيانات.",
+      "parentId": "lineage-hamad"
+    },
+    {
+      "id": "hamad-unknown-2",
+      "name": "ابن غير مسمى (2)",
+      "gender": "male",
+      "birth": "",
+      "note": "ورد ضمن العدد الإجمالي لأبناء حمد، ولم يرد اسمه في البيانات.",
+      "parentId": "lineage-hamad"
+    },
+    {
+      "id": "hamad-unknown-3",
+      "name": "ابن غير مسمى (3)",
+      "gender": "male",
+      "birth": "",
+      "note": "ورد ضمن العدد الإجمالي لأبناء حمد، ولم يرد اسمه في البيانات.",
+      "parentId": "lineage-hamad"
+    },
+    {
+      "id": "p-root",
+      "name": "سليمان",
+      "gender": "male",
+      "birth": "",
+      "note": "رحمه الله · ابن حمد بن سليمان · عدد الأبناء المذكور: 12",
+      "parentId": "lineage-hamad"
     },
     {
       "id": "s2",
@@ -48,46 +97,6 @@
       "gender": "male",
       "birth": "",
       "note": "رحمه الله · عدد الأبناء المذكور: 12",
-      "parentId": "p-root"
-    },
-    {
-      "id": "sk",
-      "name": "سكيت",
-      "gender": "male",
-      "birth": "",
-      "note": "رحمه الله · عدد الأبناء المذكور: 9",
-      "parentId": "p-root"
-    },
-    {
-      "id": "az",
-      "name": "عبدالعزيز",
-      "gender": "male",
-      "birth": "",
-      "note": "رحمه الله · عدد الأبناء المذكور: 7",
-      "parentId": "p-root"
-    },
-    {
-      "id": "n1",
-      "name": "نورة",
-      "gender": "female",
-      "birth": "",
-      "note": "رحمها الله",
-      "parentId": "p-root"
-    },
-    {
-      "id": "hs",
-      "name": "حصة",
-      "gender": "female",
-      "birth": "",
-      "note": "رحمها الله",
-      "parentId": "p-root"
-    },
-    {
-      "id": "md1",
-      "name": "موضي",
-      "gender": "female",
-      "birth": "",
-      "note": "رحمها الله",
       "parentId": "p-root"
     },
     {
@@ -112,7 +121,7 @@
       "gender": "male",
       "birth": "",
       "note": "",
-      "parentId": "ar"
+      "parentId": "p-root"
     },
     {
       "id": "at",
@@ -120,7 +129,7 @@
       "gender": "male",
       "birth": "",
       "note": "عدد الأبناء المذكور: 10",
-      "parentId": "ar"
+      "parentId": "p-root"
     },
     {
       "id": "sl",
@@ -128,7 +137,7 @@
       "gender": "male",
       "birth": "",
       "note": "عدد الأبناء المذكور: 11",
-      "parentId": "ar"
+      "parentId": "p-root"
     },
     {
       "id": "lt",
@@ -136,7 +145,7 @@
       "gender": "female",
       "birth": "",
       "note": "",
-      "parentId": "ar"
+      "parentId": "p-root"
     },
     {
       "id": "md2",
@@ -144,7 +153,7 @@
       "gender": "female",
       "birth": "",
       "note": "",
-      "parentId": "ar"
+      "parentId": "p-root"
     },
     {
       "id": "al1",
@@ -152,7 +161,7 @@
       "gender": "female",
       "birth": "",
       "note": "",
-      "parentId": "ar"
+      "parentId": "p-root"
     },
     {
       "id": "om",
@@ -160,7 +169,7 @@
       "gender": "male",
       "birth": "",
       "note": "عدد الأبناء المذكور: 5",
-      "parentId": "ar"
+      "parentId": "p-root"
     },
     {
       "id": "so",
@@ -168,7 +177,7 @@
       "gender": "female",
       "birth": "",
       "note": "",
-      "parentId": "ar"
+      "parentId": "p-root"
     },
     {
       "id": "is",
@@ -176,7 +185,7 @@
       "gender": "male",
       "birth": "",
       "note": "عدد الأبناء المذكور: 5",
-      "parentId": "ar"
+      "parentId": "p-root"
     },
     {
       "id": "ly",
@@ -184,7 +193,7 @@
       "gender": "female",
       "birth": "",
       "note": "",
-      "parentId": "ar"
+      "parentId": "p-root"
     },
     {
       "id": "hd",
@@ -232,7 +241,7 @@
       "gender": "male",
       "birth": "",
       "note": "عدد الأبناء المذكور: 4",
-      "parentId": "p-root"
+      "parentId": "ar"
     },
     {
       "id": "mr",
@@ -240,7 +249,7 @@
       "gender": "female",
       "birth": "",
       "note": "",
-      "parentId": "p-root"
+      "parentId": "ar"
     },
     {
       "id": "s3",
@@ -248,7 +257,7 @@
       "gender": "male",
       "birth": "",
       "note": "عدد الأبناء المذكور: 4",
-      "parentId": "p-root"
+      "parentId": "ar"
     },
     {
       "id": "h2",
@@ -256,7 +265,7 @@
       "gender": "male",
       "birth": "",
       "note": "عدد الأبناء المذكور: 4",
-      "parentId": "p-root"
+      "parentId": "ar"
     },
     {
       "id": "n2",
@@ -264,7 +273,7 @@
       "gender": "female",
       "birth": "",
       "note": "",
-      "parentId": "p-root"
+      "parentId": "ar"
     },
     {
       "id": "sj",
@@ -272,7 +281,7 @@
       "gender": "female",
       "birth": "",
       "note": "",
-      "parentId": "p-root"
+      "parentId": "ar"
     },
     {
       "id": "m2",
@@ -280,7 +289,7 @@
       "gender": "male",
       "birth": "",
       "note": "عدد الأبناء المذكور: 3",
-      "parentId": "p-root"
+      "parentId": "ar"
     },
     {
       "id": "mo",
@@ -288,7 +297,7 @@
       "gender": "male",
       "birth": "",
       "note": "",
-      "parentId": "p-root"
+      "parentId": "ar"
     },
     {
       "id": "bd",
@@ -296,7 +305,7 @@
       "gender": "male",
       "birth": "",
       "note": "",
-      "parentId": "p-root"
+      "parentId": "ar"
     },
     {
       "id": "bo",
@@ -304,7 +313,7 @@
       "gender": "female",
       "birth": "",
       "note": "",
-      "parentId": "p-root"
+      "parentId": "ar"
     },
     {
       "id": "at1",
