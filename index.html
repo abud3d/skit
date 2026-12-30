@@ -42,13 +42,37 @@ body{background:#f1f5f1}.hero{padding-bottom:30px}.intro{margin-top:28px}
 @media(max-width:850px){.tree-area{min-height:450px;padding:30px 12px 55px}.person{width:168px}.workspace{grid-template-columns:1fr}}
 @media(max-width:520px){.tree-area{padding:24px 8px 45px}.person{width:148px;min-height:116px;padding:10px 7px}.children{padding-top:25px}.children:before,.children>.branch:before{height:25px}.branch{padding:25px 5px 0}.tree>.branch{padding-top:0}.children>.branch{flex:0 0 auto}.mini button{font-size:9px;padding:4px 6px}}
 
+
+/* Organic tree canvas */
+.workspace{display:block}
+.tree-panel{width:100%;overflow:hidden}
+.tree-area{height:min(76vh,900px);min-height:560px;overflow:auto;padding:38px 28px 70px;background-color:#f5f8f2;background-image:radial-gradient(#cbd9c8 1px,transparent 1px);background-size:24px 24px;cursor:grab}
+.tree-area:active{cursor:grabbing}
+#treeContent{display:block;width:max-content;min-width:100%;min-height:100%}
+.organic-tree{display:block;max-width:none;overflow:visible}
+.tree-edge{fill:none;stroke:#92734b;stroke-width:7;stroke-linecap:round;opacity:.8}
+.tree-edge.female-edge{stroke:#a77b8c;stroke-width:5}
+.tree-node{cursor:pointer;outline:none}
+.tree-node .node-ring{fill:#fffdf5;stroke:#315b42;stroke-width:4;filter:drop-shadow(0 5px 7px #253b251c);transition:fill .15s,stroke .15s}
+.tree-node.female .node-ring{fill:#fff8fb;stroke:#a77b8c}
+.tree-node.selected .node-ring,.tree-node:hover .node-ring{stroke:#c49b4f;stroke-width:6;fill:#fff4d8}
+.tree-node.match .node-ring{stroke:#c49b4f;stroke-width:6}
+.node-name{fill:#203b2d;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:12px;font-weight:700;text-anchor:middle;pointer-events:none}
+.node-count{fill:#718477;font-family:'IBM Plex Sans Arabic',sans-serif;font-size:9px;text-anchor:middle;pointer-events:none}
+.node-add{cursor:pointer}
+.node-add circle{fill:#1d5b40;stroke:#fff;stroke-width:3}
+.node-add text{fill:white;font-size:18px;font-weight:700;text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.tree-legend{background:#fbfdf8}
+.side{margin-top:16px;position:static}
+@media(max-width:700px){.tree-area{height:68vh;min-height:440px;padding:22px 12px 45px}.tree-node .node-ring{stroke-width:3}.tree-edge{stroke-width:6}.node-name{font-size:11px}}
+
 </style>
 </head>
 <body>
 <header class="hero"><div class="top"><div class="brand"><div class="crest">✧</div><div><strong>عائلة السكيت</strong><small>الجذور تجمعنا · شجرة العائلة</small></div></div><div class="top-actions"><button class="btn ghost" id="importBtn">استيراد بيانات</button><button class="btn ghost" id="exportBtn">تصدير الشجرة</button><button class="btn primary" id="addRootBtn">＋ إضافة الجد المؤسس</button></div></div><div class="intro"><div class="eyebrow">الأصل · الامتداد · الترابط</div><h1>شجرة عائلة السكيت</h1><p>مساحة عائلية تجمع الأجيال وتحفظ الأسماء والروابط والذكريات. ابدأ بإضافة الاسم الأول، ثم أضف الأبناء والأحفاد لتكبر الشجرة جيلاً بعد جيل.</p><div class="stats"><div class="stat"><b id="countPeople">0</b><span>إجمالي الأفراد</span></div><div class="stat"><b id="countBranches">0</b><span>الفروع العائلية</span></div><div class="stat"><b id="countGenerations">0</b><span>الأجيال</span></div></div></div></header>
-<main class="wrap"><div class="toolbar"><div><strong>المشجرة العائلية</strong><div class="hint">اضغط على بطاقة أي فرد لعرض بياناته وإدارة فرعه</div></div><div class="tools"><input class="search" id="search" placeholder="ابحث عن اسم في الشجرة..."><button class="btn" id="collapseBtn">طيّ الفروع</button><button class="btn" id="expandBtn">فتح الفروع</button><button class="btn" id="fitBtn">إعادة ضبط العرض</button></div></div>
-<div class="workspace"><section class="tree-panel"><div class="panel-head"><h2>الشجرة العائلية المتفرعة</h2><span class="hint">كل بطاقة تمثل فرداً وتتصل مباشرة بفرعه وأبنائه</span></div><div class="tree-legend"><span><i></i> فرع الأبناء</span><span><i class="female"></i> فرع البنات</span><span><i class="branch-dot"></i> اضغط على البطاقة لعرض التفاصيل</span></div><div class="tree-area" id="treeArea"><div id="treeContent"></div></div></section>
-<aside class="side" id="details"><h3>بيانات الفرد</h3><div class="side-empty">اختر اسماً من الشجرة لعرض تفاصيله، أو أضف الجد المؤسس للبدء في بناء شجرة العائلة.</div></aside></div><div class="footer">© <span id="year"></span> عائلة السكيت · شجرة تحفظ صلة الأجيال</div></main>
+<main class="wrap"><div class="toolbar"><div><strong>المشجرة العائلية</strong><div class="hint">اضغط على دائرة الاسم لعرض بياناته، واستخدم (+) لإضافة ابن أو ابنة</div></div><div class="tools"><input class="search" id="search" placeholder="ابحث عن اسم في الشجرة..."><button class="btn" id="collapseBtn">طيّ الفروع</button><button class="btn" id="expandBtn">فتح الفروع</button><button class="btn" id="zoomOutBtn">− تصغير</button><button class="btn" id="zoomInBtn">＋ تكبير</button><button class="btn" id="fitBtn">إعادة ضبط العرض</button></div></div>
+<div class="workspace"><section class="tree-panel"><div class="panel-head"><h2>الشجرة العائلية المتفرعة</h2><span class="hint">الأغصان تربط الأجيال، وكل دائرة تمثل فرداً في العائلة</span></div><div class="tree-legend"><span><i></i> فرع الأبناء</span><span><i class="female"></i> فرع البنات</span><span><i class="branch-dot"></i> اضغط على البطاقة لعرض التفاصيل</span></div><div class="tree-area" id="treeArea"><div id="treeContent"></div></div></section>
+<aside class="side" id="details"><h3>بيانات الفرد</h3><div class="side-empty">اختر دائرة الاسم لعرض التفاصيل، أو اضغط (+) لإضافة فرع جديد.</div></aside></div><div class="footer">© <span id="year"></span> عائلة السكيت · شجرة تحفظ صلة الأجيال</div></main>
 <div class="modal-back" id="modalBack"><div class="modal"><h3 id="modalTitle">إضافة فرد</h3><p id="modalDesc">أدخل البيانات المتوفرة، ويمكنك استكمالها لاحقاً.</p><form id="personForm"><input type="hidden" id="personId"><div class="form-grid"><div class="full"><label class="field-label">الاسم الكامل *</label><input class="field" id="personName" required maxlength="100" placeholder="الاسم الثلاثي أو الكامل"></div><div><label class="field-label">النوع</label><select class="field" id="personGender"><option value="male">ذكر</option><option value="female">أنثى</option></select></div><div><label class="field-label">سنة الميلاد</label><input class="field" id="personBirth" inputmode="numeric" placeholder="مثال: 1370"></div><div class="full"><label class="field-label">نبذة أو ملاحظات</label><textarea class="field" id="personNote" rows="3" placeholder="معلومات إضافية (اختياري)"></textarea></div></div><div class="modal-actions"><button class="btn primary" type="submit">حفظ البيانات</button><button class="btn" type="button" id="cancelModal">إلغاء</button></div></form></div></div>
 <input type="file" id="fileInput" accept=".json,application/json" hidden><div class="toast" id="toast"></div>
 <script>
@@ -66,16 +90,59 @@ function notify(msg){$('toast').textContent=msg;$('toast').classList.add('show')
 function openModal(kind,parentId=null,p=null){mode=kind;parentForAdd=parentId;$('personForm').reset();$('personId').value=p?.id||'';$('personName').value=p?.name||'';$('personGender').value=p?.gender||'male';$('personBirth').value=p?.birth||'';$('personNote').value=p?.note||'';$('modalTitle').textContent=kind==='edit'?'تعديل بيانات الفرد':parentId?'إضافة ابن / ابنة':'إضافة الجد المؤسس';$('modalDesc').textContent=parentId?'سيتم ربط الاسم بالشخص المحدد كأحد أبنائه.':'أدخل الاسم كما ورد في المصدر العائلي، ويمكنك إضافة بقية التفاصيل لاحقاً.';$('modalBack').classList.add('show');$('personName').focus()}
 function closeModal(){$('modalBack').classList.remove('show')}
 $('personForm').addEventListener('submit',e=>{e.preventDefault();const name=$('personName').value.trim();if(!name)return;const data={name,gender:$('personGender').value,birth:$('personBirth').value.trim(),note:$('personNote').value.trim()};if(mode==='edit'){const p=person($('personId').value);if(p)Object.assign(p,data)}else{const p={id:uid(),...data,parentId:parentForAdd};people.push(p);selected=p.id}save();closeModal();notify('تم حفظ البيانات على هذا الجهاز')});
-function card(p){const active=selected===p.id,kids=children(p.id);return '<article class="person '+(active?'selected':'')+'" data-person="'+safe(p.id)+'" data-gender="'+safe(p.gender)+'"><div class="avatar">'+(p.gender==='female'?'♙':'♟')+'</div><strong>'+safe(p.name)+'</strong><small>'+(p.birth?'مواليد '+safe(p.birth):'من عائلة السكيت')+'</small><div class="mini"><button data-add="'+safe(p.id)+'" type="button">＋ إضافة ابن</button>'+(kids.length?'<button data-toggle="'+safe(p.id)+'" type="button">'+(collapsed.has(p.id)?'＋ فتح الفرع':'− طي الفرع')+' · '+kids.length+'</button>':'')+'</div></article>'}
-function branch(p){const kids=children(p.id),isCollapsed=collapsed.has(p.id);return '<div class="branch '+(isCollapsed?'collapsed':'')+'">'+card(p)+(kids.length?'<div class="children">'+kids.map(branch).join('')+'</div>':'')+'</div>'}
-function render(){const roots=people.filter(p=>!p.parentId);const q=$('search').value.trim().toLowerCase();$('countPeople').textContent=people.length;$('countBranches').textContent=roots.length;let max=0;function depth(p,n){max=Math.max(max,n);children(p.id).forEach(c=>depth(c,n+1))}roots.forEach(p=>depth(p,1));$('countGenerations').textContent=max;
-if(!people.length){$('treeContent').innerHTML='<div class="empty"><div class="symbol">✧</div><h3>هنا تبدأ حكاية العائلة</h3><p>لم تتم إضافة أسماء بعد. أضف الجد المؤسس أولاً، ثم أضف أبناءه وأحفاده تحت كل اسم. يمكنك لاحقاً استيراد ملف البيانات الذي ستستخرجه من المشجرة القديمة.</p><button class="btn primary" onclick="document.getElementById(\'addRootBtn\').click()">＋ ابدأ بإضافة أول اسم</button></div>'}
-else{let visible=roots;if(q){const matches=people.filter(p=>p.name.toLowerCase().includes(q));const ids=new Set();function addAncestors(p){if(!p)return;ids.add(p.id);addAncestors(person(p.parentId))}matches.forEach(addAncestors);visible=roots.filter(p=>ids.has(p.id));}
-$('treeContent').innerHTML='<div class="tree">'+visible.map(branch).join('')+'</div>'}
-document.querySelectorAll('[data-person]').forEach(el=>el.addEventListener('click',e=>{if(e.target.closest('[data-add]'))return;selected=el.dataset.person;render();showDetails()}));
-document.querySelectorAll('[data-add]').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();openModal('add',el.dataset.add)}));
-document.querySelectorAll('[data-toggle]').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();const id=el.dataset.toggle;collapsed.has(id)?collapsed.delete(id):collapsed.add(id);render()}));
-if(selected&&!person(selected))selected=null;showDetails()}
+
+let zoom=1,treeNatural={width:900,height:500};
+function svgText(name,x,y){
+ const words=String(name||'').split(/\s+/);let lines=[],line='';
+ words.forEach(w=>{if((line+' '+w).trim().length>13&&line){lines.push(line);line=w}else line=(line+' '+w).trim()});
+ if(line)lines.push(line);if(lines.length>3)lines=[lines[0],lines[1],lines.slice(2).join(' ')];
+ const offset=-(lines.length-1)*7;
+ return '<text class="node-name" x="'+x+'" y="'+(y+offset)+'">'+lines.map((t,i)=>'<tspan x="'+x+'" dy="'+(i?14:0)+'">'+safe(t)+'</tspan>').join('')+'</text>';
+}
+function applyZoom(){
+ const svg=$('treeContent').querySelector('svg');if(!svg)return;
+ svg.style.width=Math.max(treeNatural.width,$('treeArea').clientWidth/zoom)*zoom+'px';
+ svg.style.height=treeNatural.height*zoom+'px';
+}
+function render(){
+ const roots=people.filter(p=>!p.parentId),q=$('search').value.trim().toLowerCase();
+ $('countPeople').textContent=people.length;$('countBranches').textContent=roots.length;
+ let max=0;function depth(p,n){max=Math.max(max,n);children(p.id).forEach(c=>depth(c,n+1))}
+ roots.forEach(p=>depth(p,1));$('countGenerations').textContent=max;
+ if(!people.length){$('treeContent').innerHTML='<div class="empty"><div class="symbol">✧</div><h3>هنا تبدأ حكاية العائلة</h3><p>أضف الجد المؤسس، ثم أضف أبناءه وأحفاده من علامة (+) على كل دائرة.</p><button class="btn primary" onclick="document.getElementById(\'addRootBtn\').click()">＋ ابدأ بإضافة أول اسم</button></div>';showDetails();return}
+ let cursor=95,maxDepth=1;
+ function layout(p,d,seen){
+   if(seen.has(p.id))return null;
+   const next=new Set(seen);next.add(p.id);maxDepth=Math.max(maxDepth,d);
+   const kids=collapsed.has(p.id)?[]:children(p.id).map(c=>layout(c,d+1,next)).filter(Boolean);
+   let x;if(kids.length)x=kids.reduce((a,k)=>a+k.x,0)/kids.length;else{x=cursor;cursor+=146}
+   return {p,x,y:95+(d-1)*158,d,kids};
+ }
+ const forest=roots.map(p=>layout(p,1,new Set())).filter(Boolean);
+ const nodes=[],edges=[];
+ function collect(n){nodes.push(n);n.kids.forEach(k=>{edges.push({a:n,b:k,female:k.p.gender==='female'});collect(k)})}
+ forest.forEach(collect);
+ treeNatural={width:Math.max(360,cursor+35),height:Math.max(260,120+(maxDepth-1)*158+115)};
+ const matches=new Set(people.filter(p=>p.name.toLowerCase().includes(q)).map(p=>p.id));
+ let svg='<svg class="organic-tree" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+treeNatural.width+' '+treeNatural.height+'" width="'+treeNatural.width+'" height="'+treeNatural.height+'" role="group" aria-label="الشجرة العائلية">';
+ svg+='<defs><linearGradient id="branchWood" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#98734a"/><stop offset="1" stop-color="#527b57"/></linearGradient></defs>';
+ edges.forEach(e=>{const a=e.a,b=e.b,sy=a.y+47,ey=b.y-47,mid=(sy+ey)/2;svg+='<path class="tree-edge '+(e.female?'female-edge':'')+'" d="M '+a.x+' '+sy+' C '+a.x+' '+mid+' '+b.x+' '+mid+' '+b.x+' '+ey+'"/>'});
+ nodes.forEach(n=>{
+   const p=n.p,r=n.d===1?54:46,active=selected===p.id,match=matches.has(p.id);
+   svg+='<g class="tree-node '+(p.gender==='female'?'female ':'')+(active?'selected ':'')+(match&&q?'match':'')+'" data-person="'+safe(p.id)+'" tabindex="0" role="button" aria-label="'+safe(p.name)+'">';
+   svg+='<circle class="node-ring" cx="'+n.x+'" cy="'+n.y+'" r="'+r+'"/>'+svgText(p.name,n.x,n.y);
+   if(children(p.id).length)svg+='<text class="node-count" x="'+n.x+'" y="'+(n.y+32)+'">'+children(p.id).length+' أبناء</text>';
+   svg+='<g class="node-add" data-add="'+safe(p.id)+'" role="button" aria-label="إضافة ابن إلى '+safe(p.name)+'"><circle cx="'+(n.x+r*.72)+'" cy="'+(n.y+r*.72)+'" r="15"/><text x="'+(n.x+r*.72)+'" y="'+(n.y+r*.72+1)+'">+</text></g>';
+   svg+='</g>';
+ });
+ svg+='</svg>';$('treeContent').innerHTML=svg;applyZoom();
+ $('treeContent').querySelectorAll('[data-person]').forEach(el=>{
+   el.addEventListener('click',e=>{if(e.target.closest('[data-add]'))return;selected=el.dataset.person;render()});
+   el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();selected=el.dataset.person;render()}});
+ });
+ $('treeContent').querySelectorAll('[data-add]').forEach(el=>el.addEventListener('click',e=>{e.stopPropagation();openModal('add',el.dataset.add)}));
+ showDetails();
+}
 function showDetails(){const p=person(selected);if(!p){$('details').innerHTML='<h3>بيانات الفرد</h3><div class="side-empty">اختر اسماً من الشجرة لعرض تفاصيله وإدارة فرعه.</div>';return}
 const kids=children(p.id);$('details').innerHTML='<div class="detail-avatar">'+(p.gender==='female'?'♙':'♟')+'</div><div class="detail-name">'+safe(p.name)+'</div><div class="detail-meta">'+(p.gender==='female'?'أنثى':'ذكر')+(p.birth?' · '+safe(p.birth):'')+'</div><div class="side-line"></div><div class="hint">الأبناء: <b>'+kids.length+'</b></div>'+(p.note?'<p style="font-size:12px;line-height:1.8">'+safe(p.note)+'</p>':'')+'<div class="detail-actions"><button class="btn primary" id="detailAdd">＋ إضافة ابن</button><button class="btn" id="detailEdit">تعديل البيانات</button><button class="btn" id="detailExport">تصدير الفرع</button><button class="btn" id="detailDelete" style="color:#a33">حذف الفرد</button></div><div class="side-line"></div><div class="hint">إضافة الأبناء تتم مباشرة تحت هذا الاسم، ويمكن توسيع الشجرة دون حد عملي للأجيال.</div>';
 $('detailAdd').onclick=()=>openModal('add',p.id);$('detailEdit').onclick=()=>openModal('edit',null,p);$('detailExport').onclick=()=>download({version:2,revision:4,family:'السكيت',people:subtree(p.id)},'skit-branch-'+p.name+'.json');$('detailDelete').onclick=()=>{if(children(p.id).length){notify('لا يمكن حذف شخص لديه أبناء قبل نقل الأبناء أو حذفهم');return}if(confirm('هل تريد حذف '+p.name+'؟')){people=people.filter(x=>x.id!==p.id);selected=null;save();notify('تم حذف الفرد')}}}
@@ -84,7 +151,7 @@ function download(data,name){const blob=new Blob([JSON.stringify(data,null,2)],{
 $('addRootBtn').onclick=()=>openModal('add');$('cancelModal').onclick=closeModal;$('modalBack').addEventListener('click',e=>{if(e.target===$('modalBack'))closeModal()});
 $('exportBtn').onclick=()=>download({version:2,revision:4,family:'السكيت',people},'skit-family-tree.json');
 $('importBtn').onclick=()=>$('fileInput').click();$('fileInput').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!Array.isArray(d.people))throw Error();const incoming=d.people.filter(p=>p&&p.id&&p.name);if(!confirm('سيتم استبدال الشجرة الحالية بـ '+incoming.length+' فرد. هل تريد المتابعة؟'))return;people=incoming;selected=null;save();notify('تم استيراد '+people.length+' فرد')}catch(err){notify('ملف غير صالح. استخدم ملف JSON للشجرة')}e.target.value=''};
-$('search').oninput=render;$('collapseBtn').onclick=()=>{people.filter(p=>children(p.id).length).forEach(p=>collapsed.add(p.id));render()};$('expandBtn').onclick=()=>{collapsed.clear();render()};$('fitBtn').onclick=()=>{$('search').value='';selected=null;collapsed.clear();render();$('treeArea').scrollTo({left:0,top:0,behavior:'smooth'})};
+$('search').oninput=render;$('zoomInBtn').onclick=()=>{zoom=Math.min(2.5,zoom+.15);applyZoom()};$('zoomOutBtn').onclick=()=>{zoom=Math.max(.45,zoom-.15);applyZoom()};$('collapseBtn').onclick=()=>{people.filter(p=>children(p.id).length).forEach(p=>collapsed.add(p.id));render()};$('expandBtn').onclick=()=>{collapsed.clear();render()};$('fitBtn').onclick=()=>{$('search').value='';selected=null;collapsed.clear();zoom=1;render();$('treeArea').scrollTo({left:0,top:0,behavior:'smooth'})};
 $('year').textContent=new Date().getFullYear();load();render();
 })();
 </script></body></html>
