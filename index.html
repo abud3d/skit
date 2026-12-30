@@ -93,7 +93,7 @@ $('personForm').addEventListener('submit',e=>{e.preventDefault();const name=$('p
 
 let zoom=1,treeNatural={width:900,height:500};
 function svgText(name,x,y){
- const words=String(name||'').split(/\\s+/);let lines=[],line='';
+ const words=String(name||'').split(/\s+/);let lines=[],line='';
  words.forEach(w=>{if((line+' '+w).trim().length>13&&line){lines.push(line);line=w}else line=(line+' '+w).trim()});
  if(line)lines.push(line);if(lines.length>3)lines=[lines[0],lines[1],lines.slice(2).join(' ')];
  const offset=-(lines.length-1)*7;
@@ -109,7 +109,7 @@ function render(){
  $('countPeople').textContent=people.length;$('countBranches').textContent=roots.length;
  let max=0;function depth(p,n){max=Math.max(max,n);children(p.id).forEach(c=>depth(c,n+1))}
  roots.forEach(p=>depth(p,1));$('countGenerations').textContent=max;
- if(!people.length){$('treeContent').innerHTML='<div class="empty"><div class="symbol">✧</div><h3>هنا تبدأ حكاية العائلة</h3><p>أضف الجد المؤسس، ثم أضف أبناءه وأحفاده من علامة (+) على كل دائرة.</p><button class="btn primary" onclick="document.getElementById(\\'addRootBtn\\').click()">＋ ابدأ بإضافة أول اسم</button></div>';showDetails();return}
+ if(!people.length){$('treeContent').innerHTML='<div class="empty"><div class="symbol">✧</div><h3>هنا تبدأ حكاية العائلة</h3><p>أضف الجد المؤسس، ثم أضف أبناءه وأحفاده من علامة (+) على كل دائرة.</p><button class="btn primary" onclick="document.getElementById(\'addRootBtn\').click()">＋ ابدأ بإضافة أول اسم</button></div>';showDetails();return}
  let cursor=95,maxDepth=1;
  function layout(p,d,seen){
    if(seen.has(p.id))return null;
